@@ -1,0 +1,53 @@
+/* MGH Consulting — design tokens v1.0
+ * Importer ce fichier (ou copier le bloc :root) dans le site et les supports web.
+ * Source de vérité : BRAND.md
+ */
+
+/* Police Sora (SIL OFL 1.1) — chemin relatif à ce fichier ; à adapter selon le projet. */
+@font-face {
+  font-family: "Sora";
+  src: url("../fonts/Sora-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Couleurs principales */
+  --mgh-navy: #14246b;       /* marine : fil du logo, aplats, liens, titres */
+  --mgh-red: #ff2d2d;        /* rouge : point d'arrivée, accent fort (usage parcimonieux) */
+  --mgh-yellow: #ffcb00;     /* jaune : aplats, mise en avant, fonds d'accent */
+
+  /* Couleurs de support */
+  --mgh-ink: #0f1c54;        /* marine encre : texte du logo, texte courant sur fond clair */
+  --mgh-text-muted: #4a4f66; /* texte secondaire (contraste 8:1 sur blanc) */
+  --mgh-tint: #eef1ff;       /* fond clair teinté bleu */
+  --mgh-line: #e6e9f5;       /* filets, bordures */
+  --mgh-white: #ffffff;
+
+  /* Typographie */
+  --mgh-font: "Sora", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mgh-weight-light: 300;
+  --mgh-weight-regular: 400;
+  --mgh-weight-bold: 700;
+
+  /* Formes */
+  --mgh-radius-sm: 10px;
+  --mgh-radius-md: 18px;     /* tuiles et cartes (icône d'app : 22 % du côté) */
+  --mgh-radius-full: 999px;
+}
+
+/* Exemples d'usage */
+body {
+  font-family: var(--mgh-font);
+  font-weight: var(--mgh-weight-regular);
+  color: var(--mgh-ink);
+  background: var(--mgh-white);
+}
+h1, h2, h3 {
+  font-weight: var(--mgh-weight-bold);
+  letter-spacing: -0.02em;
+  color: var(--mgh-ink);
+}
+a { color: var(--mgh-navy); }
+/* Le rouge (3,7:1 sur blanc) et le jaune (1,5:1) ne servent jamais pour du texte courant sur blanc. */
