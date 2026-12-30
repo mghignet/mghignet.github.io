@@ -1,3 +1,13 @@
+const linkedStory = document.getElementById(location.hash.slice(1));
+if (linkedStory?.matches('.case-studies details')) linkedStory.open = true;
+
+// Closing the previous story can move the newly opened heading above the viewport.
+for (const heading of document.querySelectorAll('.case-studies summary')) {
+  heading.addEventListener('click', () => {
+    requestAnimationFrame(() => heading.scrollIntoView({ block: 'nearest' }));
+  });
+}
+
 const participants = document.querySelector('#participants');
 const haircuts = [
   'M-14 3Q-19 -14 0 -16T14 4Q4 14 -14 3',
